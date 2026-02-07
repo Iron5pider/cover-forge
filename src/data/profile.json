@@ -1,0 +1,275 @@
+{
+  "personal": {
+    "name": "Armaan Sood",
+    "title": "Software Engineer",
+    "location": "Tempe, AZ",
+    "email": "asood22@asu.edu",
+    "phone": "480-979-8092",
+    "website": "armaansood.dev",
+    "linkedin": "linkedin.com/in/armaansood",
+    "github": "github.com/armaansood"
+  },
+  "summary": "Full-stack developer and AI systems builder with experience founding a software consultancy that delivered 100+ web applications. Combines strong frontend engineering (React, Next.js) with AI/ML capabilities (OpenAI API, Claude API, NLP pipelines) and data analytics (Python, SQL, Tableau).",
+  "experiences": [
+    {
+      "id": "click2craft",
+      "company": "Click 2 Craft",
+      "role": "Full-Stack Developer & Co-Founder",
+      "type": "freelance",
+      "start_date": "2024-03",
+      "end_date": "2024-11",
+      "location": "Tempe, AZ",
+      "description": "Co-founded a software consultancy delivering web applications and data solutions for local businesses.",
+      "highlights": [
+        "Developed 100+ responsive web applications for local businesses using React, Next.js, and Node.js",
+        "Built custom CMS solutions and e-commerce platforms with PostgreSQL and payment integrations",
+        "Implemented CI/CD pipelines using GitHub Actions and Vercel for automated deployments",
+        "Created reusable component libraries and maintained coding standards across projects",
+        "Integrated OpenAI API for intelligent data preprocessing and content generation across 100+ projects",
+        "Built LinkedIn Sales Navigator extraction system using Browser Use for automated lead generation",
+        "Developed NLP pipelines for text analysis and entity extraction with 95% accuracy",
+        "Created intelligent data processing pipelines reducing manual data entry by 80%",
+        "Built automated systems using AI for personalized marketing campaigns increasing engagement 25%",
+        "Designed scalable architecture for AI service integration reducing processing time by 40%",
+        "Developed data pipelines collecting business intelligence on 500+ local contractors using Python",
+        "Built automated web scraping systems achieving 95% data accuracy with BeautifulSoup and Scrapy",
+        "Created interactive Tableau dashboards tracking KPIs and business metrics for executive decisions",
+        "Designed complex SQL queries for data extraction reducing reporting time by 30+ hours monthly",
+        "Implemented data quality frameworks ensuring integrity across multiple data sources"
+      ],
+      "skills_used": ["React", "Next.js", "Node.js", "PostgreSQL", "OpenAI API", "Python", "NLP", "Tableau", "SQL", "GitHub Actions", "Vercel", "BeautifulSoup", "Scrapy"],
+      "impact_metrics": ["100+ web applications", "95% NLP accuracy", "80% reduction in manual data entry", "25% engagement increase", "40% processing time reduction", "95% data accuracy", "30+ hours saved monthly"],
+      "keywords": ["full-stack", "co-founder", "startup", "consultancy", "AI integration", "data pipelines", "web scraping", "automation", "CMS", "e-commerce"]
+    },
+    {
+      "id": "children-for-children",
+      "company": "Children For Children",
+      "role": "Software Development Intern",
+      "type": "internship",
+      "start_date": "2021-03",
+      "end_date": "2021-07",
+      "location": "Delhi, India",
+      "description": "Built web applications and data solutions improving an NGO's digital infrastructure and fundraising capabilities.",
+      "highlights": [
+        "Built web applications improving NGO's digital infrastructure using React and Express.js",
+        "Implemented payment gateway integration successfully raising $2,400 for education initiatives",
+        "Created responsive interfaces supporting multiple device types with 40% increased engagement",
+        "Developed algorithmic strategies for digital engagement optimization achieving 40% increase",
+        "Built predictive models for donor behavior analysis raising $2,400 through AI insights",
+        "Implemented recommendation systems for content personalization using collaborative filtering",
+        "Analyzed donor engagement patterns identifying opportunities that raised $2,400 for education programs",
+        "Created data visualizations and dashboards tracking fundraising metrics and campaign performance",
+        "Developed Python scripts automating data collection and processing workflows",
+        "Performed cohort analysis understanding donor retention patterns improving by 25%",
+        "Conducted quantitative research on digital engagement strategies for NGO effectiveness",
+        "Designed data collection instruments ensuring validity and reliability of metrics"
+      ],
+      "skills_used": ["React", "Express.js", "Python", "R", "Payment Gateway", "Data Visualization", "Statistical Analysis", "Collaborative Filtering"],
+      "impact_metrics": ["$2,400 raised", "40% engagement increase", "25% donor retention improvement"],
+      "keywords": ["NGO", "nonprofit", "fundraising", "payment integration", "data analysis", "engagement optimization", "donor analytics"]
+    },
+    {
+      "id": "ywca",
+      "company": "YWCA",
+      "role": "Technology Intern",
+      "type": "internship",
+      "start_date": "2020-07",
+      "end_date": "2020-12",
+      "location": "Delhi, India",
+      "description": "Developed web components, data visualizations, and research systems for mental health awareness campaigns.",
+      "highlights": [
+        "Developed interactive web components for mental health awareness campaigns using JavaScript",
+        "Built data visualization dashboards using D3.js for program metrics",
+        "Led technical implementation for educational video platform using Agile methodologies",
+        "Developed automated content analysis systems using NLP for research categorization",
+        "Built classification models achieving 20% improvement in program effectiveness",
+        "Created ML pipelines for sentiment analysis and feedback processing",
+        "Collected and analyzed survey data on mental health programs using R and Python",
+        "Created statistical reports for program evaluation improving awareness by 20%",
+        "Developed data collection frameworks ensuring quality and GDPR compliance",
+        "Built visualization tools presenting complex findings to non-technical stakeholders",
+        "Led research project investigating peer pressure effects on adolescent mental health",
+        "Designed mixed-methods study combining quantitative surveys with qualitative interviews",
+        "Performed statistical analysis using SPSS and R with significance testing",
+        "Developed research protocols following IRB ethical guidelines"
+      ],
+      "skills_used": ["JavaScript", "D3.js", "Python", "R", "SPSS", "NLP", "Machine Learning", "Agile", "Data Visualization"],
+      "impact_metrics": ["20% program effectiveness improvement", "20% awareness increase"],
+      "keywords": ["mental health", "awareness campaigns", "data visualization", "NLP", "sentiment analysis", "research", "mixed-methods", "Agile"]
+    },
+    {
+      "id": "asu-research",
+      "company": "Arizona State University",
+      "role": "Independent Researcher - AI Knowledge Management",
+      "type": "full-time",
+      "start_date": "2024-09",
+      "end_date": "present",
+      "location": "Tempe, AZ",
+      "description": "Researching AI-assisted knowledge organization, multi-agent systems, and voice interface design.",
+      "highlights": [
+        "Investigating effectiveness of AI-assisted knowledge organization across 1000+ documents",
+        "Developing experimental framework using Claude Code CLI and MCP servers for multi-agent systems",
+        "Collecting user interaction data from voice interface implementations measuring retrieval patterns",
+        "Building prototypes testing hypotheses about information organization and cognitive load reduction",
+        "Documenting findings on GitHub ensuring reproducibility and open science practices"
+      ],
+      "skills_used": ["Claude API", "MCP Protocol", "Python", "Voice APIs", "RAG Systems"],
+      "impact_metrics": ["1000+ documents managed", "90% faster retrieval"],
+      "keywords": ["research", "AI", "knowledge management", "multi-agent", "voice interface", "cognitive load", "HCI"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "hypersolves",
+      "name": "Hypersolves.com",
+      "description": "Founded software consultancy with full-stack web platform featuring service booking and payment processing.",
+      "tech_stack": ["React", "Node.js", "PostgreSQL", "Stripe API", "AWS"],
+      "highlights": [
+        "Founded software consultancy with full-stack web platform featuring service booking and payment processing",
+        "Implemented secure authentication, role-based access control, and automated CI/CD pipeline on AWS"
+      ],
+      "url": "hypersolves.com",
+      "keywords": ["consultancy", "SaaS", "payment processing", "authentication", "AWS"]
+    },
+    {
+      "id": "progressi-ai",
+      "name": "Progressi.ai",
+      "description": "AI-powered learning platform with personalized content generation and adaptive learning paths.",
+      "tech_stack": ["React", "Next.js", "OpenAI API", "LangChain", "Vercel"],
+      "highlights": [
+        "Developed AI-powered learning platform with personalized content generation and adaptive learning paths",
+        "Built responsive UI with dynamic content rendering and real-time progress tracking",
+        "Implemented RAG for content personalization with prompt engineering framework",
+        "Designed caching layer optimizing API costs by 60% while maintaining performance"
+      ],
+      "url": "progressi.ai",
+      "keywords": ["AI", "education", "adaptive learning", "LLM", "RAG", "prompt engineering"]
+    },
+    {
+      "id": "pkms",
+      "name": "Personal Knowledge Management System",
+      "description": "Multi-agent AI system managing 1000+ documents with voice commands and RAG architecture.",
+      "tech_stack": ["Python", "TypeScript", "Claude API", "MCP Protocol"],
+      "highlights": [
+        "Built multi-agent AI system managing 1000+ documents with 90% faster information retrieval",
+        "Implemented voice command integration and RAG architecture automating 15+ workflows",
+        "Created modular MCP server architecture for domain-specific AI agents"
+      ],
+      "github_url": "github.com/armaansood/pkms",
+      "keywords": ["AI", "knowledge management", "multi-agent", "voice", "RAG", "MCP", "automation"]
+    },
+    {
+      "id": "voice-agent",
+      "name": "Voice Agent for Property Management",
+      "description": "Voice-controlled interface with NLP for property management operations.",
+      "tech_stack": ["Python", "Node.js", "WebRTC", "Whisper API", "CRM Integration"],
+      "highlights": [
+        "Developed voice-controlled interface with natural language processing for property management",
+        "Built real-time communication features using WebSockets with automated CRM synchronization",
+        "Engineered end-to-end voice interface with natural language understanding",
+        "Implemented speech-to-text and text-to-speech pipeline with fallback mechanisms",
+        "Built intent recognition system using NLP with context-aware conversation management"
+      ],
+      "keywords": ["voice", "NLP", "WebRTC", "real-time", "CRM", "property management"]
+    },
+    {
+      "id": "claude-code-training",
+      "name": "Claude Code Training & Workflow Platform",
+      "description": "Training materials and workflow tools for AI-assisted development.",
+      "tech_stack": ["MCP Servers", "Claude Code CLI"],
+      "highlights": [
+        "Created training materials enabling 10x productivity gains for traditional developers",
+        "Developed workflow templates and MCP server configurations for agent orchestration",
+        "Built custom tools for AI-assisted development with voice-first interfaces"
+      ],
+      "keywords": ["developer tools", "AI-assisted development", "training", "productivity", "MCP"]
+    },
+    {
+      "id": "bi-platform",
+      "name": "Business Intelligence Platform",
+      "description": "Comprehensive BI solution with real-time KPI monitoring and predictive modeling.",
+      "tech_stack": ["Python", "PostgreSQL", "Tableau", "Docker"],
+      "highlights": [
+        "Designed comprehensive BI solution tracking business metrics with real-time KPI monitoring",
+        "Implemented automated data collection from multiple sources with predictive revenue modeling",
+        "Created executive dashboards reducing decision-making time by 50%"
+      ],
+      "keywords": ["business intelligence", "dashboards", "KPI", "data analytics", "predictive modeling"]
+    },
+    {
+      "id": "ai-tools-dashboard",
+      "name": "AI Tools Market Analysis Dashboard",
+      "description": "Data pipeline aggregating and analyzing 200+ AI tools with trend analysis.",
+      "tech_stack": ["Python", "Flask", "React", "D3.js"],
+      "highlights": [
+        "Built data pipeline aggregating information on 200+ AI tools with trend analysis",
+        "Created interactive visualizations with real-time updates using API integrations",
+        "Developed classification system categorizing emerging AI technologies"
+      ],
+      "keywords": ["market analysis", "AI tools", "data visualization", "trend analysis"]
+    },
+    {
+      "id": "ecommerce-analytics",
+      "name": "E-commerce Analytics Platform",
+      "description": "Customer behavior analytics across 100+ client websites.",
+      "tech_stack": ["Python", "SQL", "MongoDB", "Tableau"],
+      "highlights": [
+        "Analyzed customer behavior patterns across 100+ client websites improving conversion by 40%",
+        "Built recommendation engine using collaborative filtering increasing average order value",
+        "Implemented A/B testing framework for data-driven optimization decisions"
+      ],
+      "keywords": ["e-commerce", "analytics", "A/B testing", "recommendation engine", "conversion optimization"]
+    },
+    {
+      "id": "linkedin-sales",
+      "name": "LinkedIn Sales Intelligence System",
+      "description": "Automated lead extraction and qualification system.",
+      "tech_stack": ["Python", "Selenium", "PostgreSQL"],
+      "highlights": [
+        "Automated lead extraction and qualification reducing manual effort by 80%",
+        "Built scoring algorithms identifying high-value prospects with 95% accuracy",
+        "Created sentiment analysis pipeline for personalized outreach strategies"
+      ],
+      "keywords": ["sales intelligence", "lead generation", "automation", "sentiment analysis", "scoring"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Arizona State University",
+      "degree": "Bachelor of Science",
+      "field": "Business Data Analytics",
+      "graduation_date": "2026",
+      "relevant_coursework": ["Data Structures & Algorithms", "Discrete Mathematics", "Logic in Computer Science", "Statistical Analysis"],
+      "honors": []
+    }
+  ],
+  "skills": {
+    "languages": ["JavaScript", "TypeScript", "Python", "Java", "C++", "SQL", "R", "HTML/CSS", "MATLAB"],
+    "frameworks": ["React.js", "Next.js", "Vue.js", "Angular", "Tailwind CSS", "Material-UI", "Redux", "Express.js", "Django", "Flask", "FastAPI", "GraphQL", "LangChain", "TensorFlow", "PyTorch", "Scikit-Learn"],
+    "databases": ["PostgreSQL", "MongoDB", "MySQL", "Redis", "SQLite", "BigQuery"],
+    "tools": ["Claude Code CLI", "MCP Servers", "Webpack", "Jest", "Socket.io", "Docker", "Kubernetes", "Git", "GitHub Actions", "SPSS", "Jupyter", "LaTeX", "Tableau", "Power BI"],
+    "platforms": ["AWS", "Vercel", "Netlify"],
+    "soft_skills": ["Team Leadership", "Agile Methodologies", "Client Communication", "Technical Writing", "Research Design"],
+    "spoken_languages": ["English", "Hindi"]
+  },
+  "narrative": {
+    "origin_story": "Grew up in India, moved to Arizona State University to study Business Data Analytics. Started building software during college, co-founded a consultancy that delivered 100+ web applications, and developed a passion for AI systems — from NLP pipelines to multi-agent architectures.",
+    "career_goals": "Seeking full-stack software engineering or AI engineering roles where I can build products that combine strong frontend experiences with intelligent backend systems.",
+    "values": ["Building tools that solve real problems", "Automation over manual repetition", "Clean, maintainable code", "Open source and reproducibility"],
+    "unique_angles": ["Bilingual (English/Hindi)", "Design + code crossover — built 100+ client-facing apps", "Founded and scaled a consultancy", "Research + engineering hybrid — independent AI research at ASU", "Multi-agent AI systems expertise (Claude API, MCP Protocol)"]
+  },
+  "writing_preferences": {
+    "default_tone": "confident",
+    "avoid_phrases": [
+      "I am writing to express my interest",
+      "I believe I would be a great fit",
+      "Dear Sir/Madam",
+      "To whom it may concern",
+      "I am excited to apply",
+      "I am confident that",
+      "As you can see from my resume"
+    ],
+    "preferred_opening_style": "Lead with the strongest experience-to-requirement match. Start with a specific, relevant accomplishment.",
+    "preferred_closing_style": "End with a specific, forward-looking statement about what I want to contribute to this team or product."
+  }
+}
