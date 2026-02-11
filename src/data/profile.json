@@ -5,9 +5,9 @@
     "location": "Tempe, AZ",
     "email": "asood22@asu.edu",
     "phone": "480-979-8092",
-    "website": "armaansood.dev",
-    "linkedin": "linkedin.com/in/armaansood",
-    "github": "github.com/armaansood"
+    "website": "test-armaansood-dev.netlify.app",
+    "linkedin": "www.linkedin.com/in/armaansood-dev",
+    "github": "github.com/Iron5pider"
   },
   "summary": "Full-stack developer and AI systems builder with experience founding a software consultancy that delivered 100+ web applications. Combines strong frontend engineering (React, Next.js) with AI/ML capabilities (OpenAI API, Claude API, NLP pipelines) and data analytics (Python, SQL, Tableau).",
   "experiences": [
@@ -155,7 +155,7 @@
         "Implemented voice command integration and RAG architecture automating 15+ workflows",
         "Created modular MCP server architecture for domain-specific AI agents"
       ],
-      "github_url": "github.com/armaansood/pkms",
+      "github_url": "github.com/Iron5pider/pkms",
       "keywords": ["AI", "knowledge management", "multi-agent", "voice", "RAG", "MCP", "automation"]
     },
     {

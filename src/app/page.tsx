@@ -1,11 +1,24 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 import { JobDescriptionInput } from "@/components/job-description-input";
 import { GenerationSettings } from "@/components/generation-settings";
 import { CoverLetterOutput } from "@/components/cover-letter-output";
-import type { GenerationSettings as Settings, JDAnalysis } from "@/types";
+import { buildCoverLetterData } from "@/lib/cover-letter";
+import profileJson from "@/data/profile.json";
+import type {
+  GenerationSettings as Settings,
+  JDAnalysis,
+  Profile,
+} from "@/types";
+
+const profile = profileJson as Profile;
+
+interface UploadedFile {
+  name: string;
+  pageCount: number;
+}
 
 export default function Home() {
   const [jobDescription, setJobDescription] = useState("");
@@ -15,21 +28,67 @@ export default function Home() {
     emphasis: "balanced",
   });
   const [coverLetter, setCoverLetter] = useState("");
+  const [analysis, setAnalysis] = useState<JDAnalysis | null>(null);
+  const [isExtracting, setIsExtracting] = useState(false);
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [isGenerating, setIsGenerating] = useState(false);
   const [error, setError] = useState("");
+  const [uploadedFile, setUploadedFile] = useState<UploadedFile | null>(null);
 
-  const isLoading = isAnalyzing || isGenerating;
+  const isLoading = isExtracting || isAnalyzing || isGenerating;
+
+  const letterData = useMemo(() => {
+    if (!analysis || !coverLetter) return null;
+    return buildCoverLetterData(profile, analysis, coverLetter);
+  }, [analysis, coverLetter]);
+
+  async function handleFileUpload(file: File) {
+    setError("");
+    setIsExtracting(true);
+
+    try {
+      const formData = new FormData();
+      formData.append("file", file);
+
+      const res = await fetch("/api/extract", {
+        method: "POST",
+        body: formData,
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        throw new Error(data.error || "Failed to extract text from PDF");
+      }
+
+      const extractedText = Array.isArray(data.text)
+        ? data.text.join("\n")
+        : String(data.text ?? "");
+      setJobDescription(extractedText);
+      setUploadedFile({ name: data.filename, pageCount: data.pageCount });
+    } catch (err) {
+      setError(
+        err instanceof Error ? err.message : "Failed to extract text from PDF"
+      );
+    } finally {
+      setIsExtracting(false);
+    }
+  }
+
+  function handleRemoveFile() {
+    setUploadedFile(null);
+    setJobDescription("");
+  }
 
   async function handleGenerate() {
     if (!jobDescription.trim()) return;
 
     setError("");
     setCoverLetter("");
+    setAnalysis(null);
     setIsAnalyzing(true);
 
     try {
-      // Phase 1: Analyze JD
       const analyzeRes = await fetch("/api/analyze", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -40,15 +99,15 @@ export default function Home() {
         throw new Error(`Analysis failed: ${analyzeRes.statusText}`);
       }
 
-      const analysis: JDAnalysis = await analyzeRes.json();
+      const jdAnalysis: JDAnalysis = await analyzeRes.json();
+      setAnalysis(jdAnalysis);
       setIsAnalyzing(false);
       setIsGenerating(true);
 
-      // Phase 2: Generate cover letter (streaming)
       const generateRes = await fetch("/api/generate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ analysis, settings }),
+        body: JSON.stringify({ analysis: jdAnalysis, settings }),
       });
 
       if (!generateRes.ok) {
@@ -77,6 +136,8 @@ export default function Home() {
     setJobDescription("");
     setCoverLetter("");
     setError("");
+    setUploadedFile(null);
+    setAnalysis(null);
   }
 
   return (
@@ -84,7 +145,8 @@ export default function Home() {
       <header className="mb-10">
         <h1 className="text-2xl font-bold tracking-tight">CoverForge</h1>
         <p className="text-sm text-muted-foreground mt-1">
-          Paste a job description. Get a tailored cover letter.
+          Upload a job posting or paste a description. Get a tailored cover
+          letter.
         </p>
       </header>
 
@@ -92,7 +154,11 @@ export default function Home() {
         <JobDescriptionInput
           value={jobDescription}
           onChange={setJobDescription}
+          onFileUpload={handleFileUpload}
+          onRemoveFile={handleRemoveFile}
           disabled={isLoading}
+          isExtracting={isExtracting}
+          uploadedFile={uploadedFile}
         />
 
         <GenerationSettings
@@ -107,26 +173,31 @@ export default function Home() {
             disabled={isLoading || !jobDescription.trim()}
             className="flex-1"
           >
-            {isAnalyzing
-              ? "Analyzing..."
-              : isGenerating
-                ? "Generating..."
-                : "Generate Cover Letter"}
+            {isExtracting
+              ? "Extracting..."
+              : isAnalyzing
+                ? "Analyzing..."
+                : isGenerating
+                  ? "Generating..."
+                  : "Generate Cover Letter"}
           </Button>
           {(coverLetter || jobDescription) && (
-            <Button variant="outline" onClick={handleClear} disabled={isLoading}>
+            <Button
+              variant="outline"
+              onClick={handleClear}
+              disabled={isLoading}
+            >
               Clear
             </Button>
           )}
         </div>
 
-        {error && (
-          <p className="text-sm text-destructive">{error}</p>
-        )}
+        {error && <p className="text-sm text-destructive">{error}</p>}
 
         <CoverLetterOutput
           content={coverLetter}
           isGenerating={isGenerating}
+          letterData={letterData}
         />
       </div>
     </div>

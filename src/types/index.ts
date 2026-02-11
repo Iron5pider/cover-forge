@@ -90,3 +90,16 @@ export interface GenerationSettings {
   length: "concise" | "standard" | "detailed";
   emphasis: "technical" | "leadership" | "creative" | "balanced";
 }
+
+export interface CoverLetterData {
+  name: string;
+  phone: string;
+  email: string;
+  linkedin: string;
+  github: string;
+  website: string;
+  date: string;
+  companyName: string;
+  roleTitle: string;
+  body: string;
+}
